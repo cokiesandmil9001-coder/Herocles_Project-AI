@@ -1,0 +1,8 @@
+{
+  "theme_name": "Claude Dark",
+  "custom_border": "#9acfd3",
+  "profile_name": "R\u00e1pido",
+  "model": "llama3.2:3b",
+  "web_enabled": true,
+  "pc_tools_enabled": true
+}
